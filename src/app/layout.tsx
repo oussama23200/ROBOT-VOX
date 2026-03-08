@@ -13,8 +13,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Next.js Template",
-  description: "A minimal Next.js starter template",
+  title: "VOX App — Smart Robot & Bracelet Monitor",
+  description:
+    "Monitor and control the VOX assistance robot and smart bracelet. Track health data, battery status, and emergency features.",
 };
 
 export default function RootLayout({
