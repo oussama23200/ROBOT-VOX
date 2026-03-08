@@ -15,6 +15,7 @@ The template is a clean Next.js 16 starter with TypeScript and Tailwind CSS 4. I
 - [x] Memory bank documentation
 - [x] Recipe system for common features
 - [x] VOX App full UI — smart robot & bracelet monitoring interface
+- [x] Interactive robot features — live health metrics, mode switching, command panel, chat with VOX, mood picker, step counter
 
 ## Current Structure
 
